@@ -17,7 +17,7 @@ ProtoFusion combines explicit cross-modal feature decomposition with prototype-g
 
 [//]: # (- **Decoder:** reconstructs the fused image from the fused features.)
 
-CDE is implemented within `ProtoFusion`, rather than as a separate wrapper class. The final model always enables shallow SDD, deep SDD, and PGSF. Its input order is **`model(visible, infrared)`**.
+CDE is implemented within `ProtoFusion`, rather than as a separate wrapper class. The final model always enables shallow SDD, deep SDD, and PGSF.
 
 ## Results
 
@@ -105,7 +105,8 @@ Saved checkpoints contain `epoch`, `model`, `optimizer`, `scheduler`, and `confi
 
 ### 1. Prepare paired images
 
-Our test data can be downloaded from **Google Drive (https://drive.google.com/file/d/19Bg2ZB0kBMK5vI9MHk1LliLhxihet89C/view?usp=drive_link)**. Extract the data into `test_img/` using the directory structure below.
+Our test data can be downloaded from Google Drive. Extract the data into `test_img/` using the directory structure below.
+Google Drive: https://drive.google.com/file/d/19Bg2ZB0kBMK5vI9MHk1LliLhxihet89C/view?usp=drive_link
 
 ```text
 test_img/
