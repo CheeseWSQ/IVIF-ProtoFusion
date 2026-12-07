@@ -105,7 +105,7 @@ Saved checkpoints contain `epoch`, `model`, `optimizer`, `scheduler`, and `confi
 
 ### 1. Prepare paired images
 
-Our test data can be downloaded from **Google Drive (download link to be added)**. Extract the data into `test_img/` using the directory structure below.
+Our test data can be downloaded from **Google Drive (https://drive.google.com/file/d/19Bg2ZB0kBMK5vI9MHk1LliLhxihet89C/view?usp=drive_link)**. Extract the data into `test_img/` using the directory structure below.
 
 ```text
 test_img/
